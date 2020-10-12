@@ -13,3 +13,7 @@ I'll create posts and just record notes here as I go.
 - [Spotify](https://engineering.atspotify.com/)
 - [Square](https://developer.squareup.com/blog/category/engineering/)
 - [Gitlab Engineering Management](https://about.gitlab.com/handbook/engineering/management/)
+
+**Blog Topics to Come**
+- Dealing with Org Changes as an Engineering Team
+- Why 1:1 templates do not work
