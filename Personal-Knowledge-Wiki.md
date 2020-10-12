@@ -1,3 +1,9 @@
-Welcome to the knowledge wiki!
+Welcome to my knowledge wiki!
 
 I'll create posts and just record notes here as I go.
+
+**Books:**
+- Radical Candor
+- Accelerate
+- Managing Humans
+- The Manager's Path
