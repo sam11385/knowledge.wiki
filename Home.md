@@ -10,3 +10,4 @@ I'll create posts and just record notes here as I go.
 
 **Engineering Management and Methods**
 - [Spotify](https://engineering.atspotify.com/)
+- [Square](https://developer.squareup.com/blog/category/engineering/)
