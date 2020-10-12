@@ -7,3 +7,6 @@ I'll create posts and just record notes here as I go.
 - Accelerate
 - Managing Humans
 - The Manager's Path
+
+**Engineering Management and Methods**
+- [Spotify](https://engineering.atspotify.com/)
