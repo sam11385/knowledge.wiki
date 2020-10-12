@@ -1,0 +1,1 @@
+Radical Candor - Kim Scott
