@@ -2,8 +2,8 @@ Welcome to my knowledge wiki!
 
 I'll create posts and just record notes here as I go.
 
-**Books:**
-- Radical Candor
+**Book Reports (like 7th grade):**
+- [Radical Candor](https://github.com/sam11385/knowledge/wiki/Books---Radical-Candor)
 - Accelerate
 - Managing Humans
 - The Manager's Path
