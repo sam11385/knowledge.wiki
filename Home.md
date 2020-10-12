@@ -7,6 +7,7 @@ I'll create posts and just record notes here as I go.
 - [Accelerate](https://github.com/sam11385/knowledge/wiki/Books---Accelerate)
 - Managing Humans
 - The Manager's Path
+- The Phoenix Project
 
 **Engineering Management and Methods**
 - [Spotify](https://engineering.atspotify.com/)
