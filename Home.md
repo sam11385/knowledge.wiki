@@ -17,3 +17,4 @@ I'll create posts and just record notes here as I go.
 **Blog Topics to Come**
 - Dealing with Org Changes as an Engineering Team
 - Why 1:1 templates do not work
+- Relationships with Product Managers
