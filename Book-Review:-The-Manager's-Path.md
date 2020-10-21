@@ -1,2 +1,3 @@
 This book is dubbed "A guide for tech leaders navigating growth and change"
 
+What I like in this book is the different perspectives brought. I have always focused on coaching and mentoring. The ability to teach people is what spurred me on in my growth. The approach I always took was based on anecdotes so reading a book like this, to gain additional perspectives, has been key for me. The "Ask the CTO" sections in each of the chapters gives some of that insight. Many CTOs come from a coding background and rise through the ranks so I really like those parts.
