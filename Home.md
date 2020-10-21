@@ -6,7 +6,7 @@ I'll create posts and just record notes here as I go.
 - [Radical Candor](https://github.com/sam11385/knowledge/wiki/Books---Radical-Candor)
 - [Accelerate](https://github.com/sam11385/knowledge/wiki/Books---Accelerate)
 - Managing Humans
-- The Manager's Path
+- [The Manager's Path](https://github.com/sam11385/knowledge/wiki/Book-Review:-The-Manager's-Path)
 - [The Phoenix Project](https://github.com/sam11385/knowledge/wiki/Book-Review:--The-Phoenix-Project)
 
 **Engineering Management and Methods**
